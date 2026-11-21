@@ -1,0 +1,246 @@
+/* ============================================================
+   IA et Métiers — pages de catégories et fiches métiers
+   Thème clair : bleu / blanc / noir
+   Polices : Poppins (titres), Inter (texte), Space Mono (étiquettes), Lora (citations)
+   ============================================================ */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital@1&family=Poppins:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+:root{
+  --black:#111111;
+  --white:#ffffff;
+  --blue:#2563eb;
+  --blue-dark:#1e40af;
+  --blue-soft:#eff6ff;
+  --blue-line:#bfdbfe;
+  --muted:#4b5563;
+  --line:#e5e7eb;
+  --font-title:"Poppins","Segoe UI",system-ui,sans-serif;
+  --font-text:"Inter","Segoe UI",system-ui,sans-serif;
+  --font-mono:"Space Mono",Consolas,monospace;
+  --font-quote:"Lora",Georgia,serif;
+  --radius:14px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --accent:#2563eb;
+  --soft:#eff6ff;
+}
+/* une nuance par catégorie : noir / bleu / bleu clair */
+.cat-red{--accent:#111111;--soft:#f3f4f6}
+.cat-amber{--accent:#2563eb;--soft:#eff6ff}
+.cat-teal{--accent:#60a5fa;--soft:#e0efff}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-text);line-height:1.7;color:var(--black);background:var(--white);display:flex;flex-direction:column;min-height:100vh;animation:entree .5s ease-out}
+@keyframes entree{from{opacity:0}to{opacity:1}}
+h1,h2,h3{font-family:var(--font-title);line-height:1.25}
+
+/* ---------- En-tête ---------- */
+header{display:flex;align-items:center;gap:1.5rem;padding:2.5rem 8%;background:var(--soft);color:var(--black);border-bottom:3px solid var(--accent)}
+header h1{font-size:clamp(1.7rem,4.5vw,2.8rem);font-weight:700;letter-spacing:-.02em;margin-bottom:.4rem}
+header p{color:var(--muted);max-width:62ch}
+.logo{border-radius:12px}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.chips li{padding:.15rem .8rem;border:1px solid var(--accent);border-radius:999px;font-family:var(--font-mono);font-size:.8rem;background:var(--white);color:var(--black)}
+
+/* ---------- Contenu ---------- */
+main{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:2rem;padding:2.5rem 4%;align-items:flex-start}
+.contenu{flex:3;display:flex;flex-direction:column;gap:3rem;min-width:0}
+section{scroll-margin-top:1.5rem}
+h2{font-size:clamp(1.35rem,3vw,1.8rem);font-weight:600;margin-bottom:1rem}
+h3{font-size:1.05rem;font-weight:600;margin-bottom:.3rem}
+section>h2::before{content:"";display:inline-block;width:.35rem;height:1.4rem;margin-right:.7rem;vertical-align:-.2rem;background:var(--accent);border-radius:2px}
+
+article{background:var(--white);padding:1.2rem 1.5rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);margin-bottom:1rem;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+#presentation article:hover{transform:translateX(6px);box-shadow:0 12px 24px -14px rgba(17,17,17,.3)}
+blockquote{margin-top:1.2rem;padding:1rem 1.4rem;background:var(--soft);border-left:4px solid var(--accent);font-family:var(--font-quote);font-style:italic;font-size:1.1rem}
+.astuce{font-size:.92rem;padding:.6rem 1rem;margin-bottom:1rem;background:var(--soft);border-left:4px solid var(--accent)}
+
+/* Liste des métiers */
+.metiers{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem}
+.metiers li{flex:1 1 260px;padding:1.1rem;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.metiers li:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 16px 28px -14px rgba(17,17,17,.3)}
+.tech{font-family:var(--font-mono);font-size:.82rem;color:var(--black);margin-bottom:.6rem}
+.niveau{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:.8rem}
+.niveau span{display:block;height:100%;background:var(--accent);border-radius:3px;transform-origin:left;animation:grandit 1s ease-out}
+@keyframes grandit{from{transform:scaleX(0)}}
+dl{font-size:.92rem}
+dt{font-family:var(--font-title);font-weight:600;margin-top:.4rem}
+dd{margin:0}
+
+/* Compétences / pistes */
+.skills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem;counter-reset:s}
+.skills li{flex:1 1 230px;padding:1rem 1.1rem 1rem 3.2rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);position:relative;counter-increment:s;transition:transform .3s var(--ease),border-color .3s}
+.skills li:hover{transform:translateY(-4px);border-color:var(--accent)}
+.skills li::before{content:counter(s);position:absolute;left:.9rem;top:1rem;width:1.7rem;height:1.7rem;border:2px solid var(--accent);border-radius:50%;color:var(--black);text-align:center;font-family:var(--font-mono);font-size:.85rem;font-weight:700;line-height:1.45rem}
+
+/* Colonne de droite */
+@keyframes apparait{from{opacity:0;transform:translateY(12px)}}
+aside{flex:1;min-width:270px;position:sticky;top:1.5rem;padding:1.3rem;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);color:var(--black)}
+aside h2{font-size:1.2rem}
+aside iframe{width:100%;aspect-ratio:16/9;border:0;background:#000}
+aside figcaption{font-size:.8rem;color:var(--muted);margin:.3rem 0 1rem}
+aside ul{padding-left:1.1rem}
+aside a{color:var(--blue-dark);text-underline-offset:4px}
+
+/* ---------- Pied de page ---------- */
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;padding:2.2rem 8%;background:var(--blue-soft);border-top:1px solid var(--blue-line);color:var(--black)}
+footer h2{font-size:1.2rem}
+footer ul{list-style:none;padding:0;margin-top:.6rem}
+footer a{color:var(--blue-dark);text-underline-offset:4px}
+footer a[href^="http"]::after{content:" \2197"}
+footer p{flex-basis:100%;color:var(--muted)}
+
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- Fiches métiers ---------- */
+.fiche{display:inline-block;margin-top:.8rem;padding:.4rem 1.2rem;background:var(--black);color:var(--white);text-decoration:none;border-radius:999px;font-size:.9rem;font-weight:500;transition:background .25s,transform .25s var(--ease)}
+.fiche:hover{background:var(--blue);transform:translateY(-2px)}
+.duo{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1rem}
+.duo div{flex:1 1 240px;padding:1rem 1.2rem;background:var(--soft);border-left:4px solid var(--accent)}
+
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{padding:1rem;text-align:left;vertical-align:top;width:50%}
+thead th{background:var(--blue-soft);color:var(--black);font-family:var(--font-title);font-weight:600;border-bottom:2px solid var(--black)}
+tbody td:first-child{border-left:4px solid #9ca3af}
+tbody td:last-child{border-left:4px solid var(--accent);background:var(--soft)}
+
+.outils{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}
+.outils li{padding:.5rem 1rem;background:var(--white);border:1px solid var(--accent);border-radius:999px;font-family:var(--font-mono);font-size:.88rem;transition:background .2s}
+.outils li:hover{background:var(--soft)}
+
+/* Aperçu au survol du menu « Métiers » (ne pas modifier : comportement) */
+main>.apercu{display:none;flex:1 1 100%;width:100%;height:80vh;min-height:520px;border:0;background:transparent}
+body:has(nav .sub li:is(:hover,:focus-within)) main>.contenu,
+body:has(nav .sub li:is(:hover,:focus-within)) main>aside,
+body:has(.apercu:hover) main>.contenu,
+body:has(.apercu:hover) main>aside{display:none}
+body:has(nav .sub .j1:is(:hover,:focus-within)) #ap1,
+body:has(nav .sub .j2:is(:hover,:focus-within)) #ap2,
+body:has(nav .sub .j3:is(:hover,:focus-within)) #ap3,
+body:has(nav .sub .j4:is(:hover,:focus-within)) #ap4,
+main>.apercu:hover{display:block;animation:apparait .4s ease-out}
+body:has(main#apercu:target){background:transparent;animation:none}
+body:has(main#apercu:target) :is(header,nav,footer){display:none}
+main#apercu:target{padding:1rem 4%}
+
+/* ---------- Menu latéral ---------- */
+.page{flex:1;display:flex;align-items:stretch}
+nav{flex:0 0 250px;background:var(--white);border-right:1px solid var(--line)}
+nav>ul{list-style:none;padding:1rem 0;position:sticky;top:0;display:flex;flex-direction:column;max-height:100vh;overflow-y:auto}
+nav a{display:block;padding:.7rem 1.4rem;color:var(--black);text-decoration:none;font-weight:500;border-left:4px solid transparent;transition:background .25s,border-color .25s,padding .25s var(--ease)}
+nav a:hover{background:var(--soft);border-left-color:var(--accent)}
+nav .retour{margin-bottom:.6rem;border-bottom:1px solid var(--line)}
+.menu>a{background:var(--blue-soft);margin-top:.6rem}
+.sub{list-style:none;padding:.2rem 0 .4rem}
+.sub a{font-weight:400;font-size:.95rem;padding-left:2.2rem}
+.sub a:hover{padding-left:2.2rem}
+
+@media (max-width:900px){
+  .page{flex-direction:column}
+  nav{flex:none;border-right:0;border-bottom:1px solid var(--line)}
+  nav>ul{position:static;flex-direction:row;flex-wrap:wrap;padding:0;max-height:none}
+  nav .retour{margin:0;border:0}
+  .menu{display:flex;flex-wrap:wrap;align-items:center}
+  .menu>a{margin:0}
+  .sub{display:flex;flex-wrap:wrap;padding:0}
+  .sub a,.sub a:hover{padding-left:1.1rem}
+  main{padding:2rem 5%}
+  aside{position:static;width:100%}
+  header{flex-direction:column;text-align:center;padding:2rem 5%}
+  .chips{justify-content:center}
+  footer{padding:2rem 5%}
+}
+@media (min-width:1400px){
+  body{font-size:1.1rem}
+  header,footer{padding-left:12%;padding-right:12%}
+  main{padding-left:5%;padding-right:5%}
+}
+
+/* ============================================================
+   THÈME BLEU MARINE DOMINANT — à coller à la FIN de index.css
+   ET à la FIN de categories.css
+   ============================================================ */
+:root{
+  --navy:#16213e;
+  --navy-2:#243055;
+  --navy-3:#33426e;
+  --sky:#7fb0ff;
+  --ice:#e8eefb;
+  --black:#16213e;        /* le "noir" du site devient le bleu marine */
+  --blue:#2563eb;
+  --blue-dark:#1e3a8a;
+  --blue-soft:#e8eefb;
+  --blue-line:#c5d3ef;
+  --muted:#4a5878;
+  --line:#d9e1f2;
+}
+.cat-red{--c:#16213e;--on:#ffffff;--accent:#16213e;--soft:#e8eefb}
+.cat-amber{--c:#2563eb;--on:#ffffff;--accent:#2563eb;--soft:#e6efff}
+.cat-teal{--c:#7fb0ff;--on:#16213e;--accent:#7fb0ff;--soft:#eaf3ff}
+
+body{background:#f4f7fd;color:var(--navy)}
+h1,h2,h3{color:var(--navy)}
+
+/* ----- En-tête + menu : tout en bleu marine ----- */
+.topbar{background:#0e1630;color:#fff}
+.entete{background:var(--navy);border-bottom:0;box-shadow:0 4px 18px rgba(22,33,62,.25)}
+header{background:var(--navy);color:#fff}
+header h1{color:#fff}
+header p{color:#c9d4ee}
+nav{background:var(--navy-2)}
+nav>ul{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.12)}
+nav a{color:#fff}
+nav>ul>li>a:hover{background:var(--navy-3)}
+nav>ul>li:hover,nav>ul>li:focus-within{border-bottom-color:var(--sky)}
+.sub{background:var(--navy);border-color:rgba(255,255,255,.12)}
+.sub a:hover{background:var(--navy-3);color:#fff}
+
+/* ----- Hero : bandeaux bleus avec le réseau en fond ----- */
+.s-bleu{background:linear-gradient(rgba(22,33,62,.6),rgba(22,33,62,.9)),url("../images/hero.svg") center/cover;color:#fff}
+.s-noir{background:linear-gradient(rgba(30,58,138,.55),rgba(22,33,62,.92)),url("../images/hero.svg") center/cover;color:#fff}
+.s-clair{background:var(--ice);border-color:var(--blue-line);color:var(--navy)}
+.slide h2{color:#fff}
+.s-clair h2{color:var(--navy)}
+.chiffre strong{color:var(--sky)}
+.s-clair .chiffre strong{color:var(--blue)}
+.bouton{background:#fff;color:var(--navy)}
+.s-clair .bouton{background:var(--navy);color:#fff}
+.s-clair .bouton:hover{background:var(--blue)}
+
+/* ----- Cartes, tuiles, sections ----- */
+section>h2::before,.titre-ligne h2::before{background:var(--navy)}
+.carte,.tuile,details,.timeline li,#role article{background:#fff}
+#role aside{background:var(--navy);color:#fff;border:0}
+#role aside h3{color:#fff}
+.tuile:hover,.tuile:focus-within{background:var(--c);color:var(--on)}
+.tuile:hover h3,.tuile:focus-within h3{color:var(--on)}
+details[open]{background:var(--ice)}
+.timeline .an{color:var(--blue)}
+
+/* ----- Pages catégories / fiches ----- */
+body[class*="cat-"] header{border-bottom:4px solid var(--accent)}
+.chips li{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+nav .retour{border-bottom-color:rgba(255,255,255,.18)}
+nav a:hover{background:var(--navy-3);border-left-color:var(--sky)}
+.menu>a{background:rgba(255,255,255,.1)}
+aside{background:var(--navy);color:#fff;border:0}
+aside h2,aside h3{color:#fff}
+aside figcaption{color:#c9d4ee}
+aside a{color:var(--sky)}
+thead th{background:var(--navy);color:#fff;border-bottom:0}
+tbody td:last-child{background:var(--soft)}
+.fiche{background:var(--navy);color:#fff}
+.fiche:hover{background:var(--blue)}
+.skills li::before{color:var(--navy)}
+td a{border-color:var(--navy);color:var(--navy)}
+td a:hover{background:var(--navy);color:#fff}
+
+/* ----- Pied de page ----- */
+footer{background:var(--navy);border-top:0;color:#cfd8ee}
+footer h2{color:#fff}
+footer a{color:var(--sky)}
+footer a:hover{color:#fff}
+.pied-marque strong{color:#fff}
+footer>p,footer p{color:#9fb0d6}
+footer>p{border-top-color:rgba(255,255,255,.15)}
