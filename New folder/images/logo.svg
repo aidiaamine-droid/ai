@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Logo IA et Métiers">
+  <!-- Disque de fond -->
+  <circle cx="50" cy="50" r="46" fill="#131D33" stroke="#4C8DFF" stroke-width="4"/>
+  <!-- Liens du réseau : centre vers les 3 catégories + triangle -->
+  <g stroke="#9FB0CC" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <line x1="50" y1="50" x2="50" y2="24"/>
+    <line x1="50" y1="50" x2="27" y2="66"/>
+    <line x1="50" y1="50" x2="73" y2="66"/>
+    <polygon points="50,24 27,66 73,66"/>
+  </g>
+  <!-- 3 noeuds = 3 catégories : disparition, transformation, émergents -->
+  <circle cx="50" cy="24" r="8" fill="#FF5A5F"/>
+  <circle cx="27" cy="66" r="8" fill="#FFA62B"/>
+  <circle cx="73" cy="66" r="8" fill="#2EC4B6"/>
+  <!-- Noeud central = l'IA -->
+  <circle cx="50" cy="50" r="6" fill="#E8EEF9"/>
+</svg>

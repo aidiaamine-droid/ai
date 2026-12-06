@@ -1,49 +1,105 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Impact de l'intelligence artificielle sur les métiers" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Impact de l'intelligence artificielle sur les métiers" name="description"/>
 <title>Traducteur de textes courants | IA et Métiers</title>
-<link rel="icon" href="images/logo.svg" type="image/svg+xml" />
-<link rel="stylesheet" type="text/css" href="css/categories.css" />
+<link href="images/logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/categories.css" rel="stylesheet"/><link href="css/prefs.css" rel="stylesheet"/>
 </head>
-<body class="cat-red">
-<!-- En-tête -->
+<body class="cat-red"><input aria-label="Français" checked="" class="pref-input" id="l-fr" name="lang" type="radio"/><input aria-label="English" class="pref-input" id="l-en" name="lang" type="radio"/><input aria-label="العربية" class="pref-input" id="l-ar" name="lang" type="radio"/><input aria-label="Mode clair / Light / فاتح" class="pref-input" id="th-light" name="theme" type="radio"/><input aria-label="Mode sombre / Dark / داكن" class="pref-input" id="th-dark" name="theme" type="radio"/>
+<div aria-label="Langue / Language / اللغة" class="prefs" role="group"><span class="seg"><label for="l-fr" title="Français">FR</label><label for="l-en" title="English">EN</label><label for="l-ar" title="العربية">عربي</label></span><span class="seg"><label for="th-light" title="Clair · Light · فاتح">☀</label><label for="th-dark" title="Sombre · Dark · داكن">☾</label></span></div>
 <header>
-  <a href="index.html" target="_top" aria-label="Retour à l'accueil"><img class="logo" src="images/logo.svg" alt="Logo IA et Métiers" width="56" height="56" /></a>
-  <div class="titre"><h1>Traducteur de textes courants</h1><p>Technologie : Traduction neuronale, LLM</p><ul class="chips"><li>En voie de disparition</li><li>Horizon : Moyen terme</li></ul></div>
+<a aria-label="Retour à l'accueil" href="index.html" target="_top"><img alt="Logo IA et Métiers" class="logo" height="56" src="images/logo.svg" width="56"/></a>
+<div class="titre">
+<h1><bdi class="l-fr" lang="fr">Traducteur de textes courants</bdi><bdi class="l-en" lang="en">Translator of everyday texts</bdi><bdi class="l-ar" lang="ar">مترجم النصوص العادية</bdi></h1>
+<p><bdi class="l-fr" lang="fr">Technologie : Traduction neuronale, LLM</bdi><bdi class="l-en" lang="en">Technology: Neural translation, LLM</bdi><bdi class="l-ar" lang="ar">التقنية: الترجمة العصبية، نماذج لغوية كبيرة</bdi></p>
+<ul class="chips">
+<li><bdi class="l-fr" lang="fr">En voie de disparition</bdi><bdi class="l-en" lang="en">On the way out</bdi><bdi class="l-ar" lang="ar">في طريقها إلى الزوال</bdi></li>
+<li><bdi class="l-fr" lang="fr">Horizon : Moyen terme</bdi><bdi class="l-en" lang="en">Horizon: Medium term</bdi><bdi class="l-ar" lang="ar">الأفق الزمني: متوسط المدى</bdi></li>
+</ul>
+</div>
 </header>
 <div class="page">
-<!-- Menu de navigation -->
 <nav aria-label="Navigation de la fiche">
-  <ul>
-    <li class="retour"><a href="disparition.html" target="_top">&#8592; Métiers en voie de disparition</a></li>
-    <li><a href="#resume">Résumé</a></li>
-    <li><a href="#avant-apres">Avant et après</a></li>
-    <li><a href="#outils">Outils</a></li>
-    <li><a href="#competences">Compétences</a></li>
-  </ul>
+<ul>
+<li class="retour"><a href="disparition.html" target="_top"><bdi class="l-fr" lang="fr">← Métiers en voie de disparition</bdi><bdi class="l-en" lang="en">← Jobs on the way out</bdi><bdi class="l-ar" lang="ar">→ مهن في طريقها إلى الزوال</bdi></a></li>
+<li><a href="#resume"><bdi class="l-fr" lang="fr">Résumé</bdi><bdi class="l-en" lang="en">Summary</bdi><bdi class="l-ar" lang="ar">ملخّص</bdi></a></li>
+<li><a href="#avant-apres"><bdi class="l-fr" lang="fr">Avant et après</bdi><bdi class="l-en" lang="en">Before and after</bdi><bdi class="l-ar" lang="ar">قبل وبعد</bdi></a></li>
+<li><a href="#outils"><bdi class="l-fr" lang="fr">Outils</bdi><bdi class="l-en" lang="en">Tools</bdi><bdi class="l-ar" lang="ar">الأدوات</bdi></a></li>
+<li><a href="#competences"><bdi class="l-fr" lang="fr">Compétences</bdi><bdi class="l-en" lang="en">Skills</bdi><bdi class="l-ar" lang="ar">المهارات</bdi></a></li>
+</ul>
 </nav>
-<!-- Contenu principal -->
 <main id="apercu">
-  <div class="contenu">
-    <!-- Section : Résumé -->
-    <section id="resume"><h2>Résumé</h2><figure><img class="contain" src="images/traducteur.png" alt="Deux bulles de dialogue représentant une traduction automatique" /><figcaption>La traduction courante est automatisée.</figcaption></figure><article><p>La traduction neuronale produit des textes corrects en quelques secondes. Le métier se déplace vers la post-édition et les contenus où la nuance culturelle compte.</p></article>
-      <div class="duo"><div><h3>Ce qui change</h3><p>Traduire emails, fiches produits, sous-titres et documents standards.</p></div><div><h3>Ce qui reste humain</h3><p>Textes littéraires, juridiques, culturels, relecture experte.</p></div></div></section>
-    <!-- Section : Avant / après -->
-    <section id="avant-apres"><h2>Avant et après l'IA</h2>
-      <table><thead><tr><th>Avant</th><th>Avec l'IA</th></tr></thead><tbody><tr><td>Le traducteur produit chaque phrase à partir de zéro.</td><td>Le modèle propose une première version. Le traducteur la corrige, harmonise le style et garantit le sens.</td></tr></tbody></table></section>
-    <!-- Section : Outils utilisés -->
-    <section id="outils"><h2>Outils et technologies</h2><ul class="outils"><li>Traduction automatique neuronale</li><li>Mémoires de traduction</li><li>Modèles de langage</li></ul></section>
-    <!-- Section : Compétences -->
-    <section id="competences"><h2>Compétences clés</h2><ol class="skills listecomp"><li>Post-édition de traduction</li><li>Spécialisation (juridique, médical, littéraire)</li><li>Gestion de terminologie</li></ol></section>
-  </div>
-  <!-- Informations complémentaires -->
-  <aside><h2>Exposition à l'IA</h2><div class="niveau" role="img" aria-label="Exposition à l'IA : 4 sur 5"><span class="n4"></span></div><p><small>Estimation indicative sur 5.</small></p><p><strong>Horizon :</strong> Moyen terme</p><h3>Autres métiers</h3><ul><li><a href="metier-saisie-donnees.html" target="_top">Opérateur de saisie de données</a></li><li><a href="metier-centre-appels.html" target="_top">Agent de centre d'appels (niveau 1)</a></li><li><a href="metier-caissier.html" target="_top">Caissier / agent de contrôle</a></li></ul></aside>
+<div class="contenu">
+<section id="resume">
+<h2><bdi class="l-fr" lang="fr">Résumé</bdi><bdi class="l-en" lang="en">Summary</bdi><bdi class="l-ar" lang="ar">ملخّص</bdi></h2><figure class="fiche-photo"><img alt="Deux bulles de dialogue représentant une traduction automatique" class="photo" loading="lazy" src="images/traducteur.png"/></figure>
+<article>
+<p><bdi class="l-fr" lang="fr">La traduction neuronale produit des textes corrects en quelques secondes. Le métier se déplace vers la post-édition et les contenus où la nuance culturelle compte.</bdi><bdi class="l-en" lang="en">Neural translation produces correct texts in a few seconds. The job is shifting towards post-editing and content where cultural nuance matters.</bdi><bdi class="l-ar" lang="ar">تنتج الترجمة العصبية نصوصًا سليمة في ثوانٍ. وتتجه المهنة نحو التحرير اللاحق والمحتوى الذي تهمّ فيه الفروق الثقافية.</bdi></p>
+</article>
+<div class="duo">
+<div>
+<h3><bdi class="l-fr" lang="fr">Ce qui change</bdi><bdi class="l-en" lang="en">What changes</bdi><bdi class="l-ar" lang="ar">ما الذي يتغيّر</bdi></h3>
+<p><bdi class="l-fr" lang="fr">Traduire emails, fiches produits, sous-titres et documents standards.</bdi><bdi class="l-en" lang="en">Translating emails, product sheets, subtitles and standard documents.</bdi><bdi class="l-ar" lang="ar">ترجمة الرسائل الإلكترونية وبطاقات المنتجات والترجمة المصاحبة والوثائق المعيارية.</bdi></p>
+</div>
+<div>
+<h3><bdi class="l-fr" lang="fr">Ce qui reste humain</bdi><bdi class="l-en" lang="en">What stays human</bdi><bdi class="l-ar" lang="ar">ما الذي يبقى بشريًا</bdi></h3>
+<p><bdi class="l-fr" lang="fr">Textes littéraires, juridiques, culturels, relecture experte.</bdi><bdi class="l-en" lang="en">Literary, legal and cultural texts, expert proofreading.</bdi><bdi class="l-ar" lang="ar">النصوص الأدبية والقانونية والثقافية والمراجعة المتخصصة.</bdi></p>
+</div>
+</div>
+</section>
+<section id="avant-apres">
+<h2><bdi class="l-fr" lang="fr">Avant et après l'IA</bdi><bdi class="l-en" lang="en">Before and after AI</bdi><bdi class="l-ar" lang="ar">قبل الذكاء الاصطناعي وبعده</bdi></h2>
+<table>
+<thead>
+<tr>
+<th><bdi class="l-fr" lang="fr">Avant</bdi><bdi class="l-en" lang="en">Before</bdi><bdi class="l-ar" lang="ar">قبل</bdi></th>
+<th><bdi class="l-fr" lang="fr">Avec l'IA</bdi><bdi class="l-en" lang="en">With AI</bdi><bdi class="l-ar" lang="ar">مع الذكاء الاصطناعي</bdi></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><bdi class="l-fr" lang="fr">Le traducteur produit chaque phrase à partir de zéro.</bdi><bdi class="l-en" lang="en">The translator produces every sentence from scratch.</bdi><bdi class="l-ar" lang="ar">ينتج المترجم كل جملة من الصفر.</bdi></td>
+<td><bdi class="l-fr" lang="fr">Le modèle propose une première version. Le traducteur la corrige, harmonise le style et garantit le sens.</bdi><bdi class="l-en" lang="en">The model proposes a first version. The translator corrects it, harmonises the style and guarantees the meaning.</bdi><bdi class="l-ar" lang="ar">يقترح النموذج نسخة أولى، ويصحّحها المترجم وينسّق الأسلوب ويضمن سلامة المعنى.</bdi></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="outils">
+<h2><bdi class="l-fr" lang="fr">Outils et technologies</bdi><bdi class="l-en" lang="en">Tools and technologies</bdi><bdi class="l-ar" lang="ar">الأدوات والتقنيات</bdi></h2>
+<ul class="outils">
+<li><bdi class="l-fr" lang="fr">Traduction automatique neuronale</bdi><bdi class="l-en" lang="en">Neural machine translation</bdi><bdi class="l-ar" lang="ar">الترجمة الآلية العصبية</bdi></li>
+<li><bdi class="l-fr" lang="fr">Mémoires de traduction</bdi><bdi class="l-en" lang="en">Translation memories</bdi><bdi class="l-ar" lang="ar">ذواكر الترجمة</bdi></li>
+<li><bdi class="l-fr" lang="fr">Modèles de langage</bdi><bdi class="l-en" lang="en">Language models</bdi><bdi class="l-ar" lang="ar">النماذج اللغوية</bdi></li>
+</ul>
+</section>
+<section id="competences">
+<h2><bdi class="l-fr" lang="fr">Compétences clés</bdi><bdi class="l-en" lang="en">Key skills</bdi><bdi class="l-ar" lang="ar">المهارات الأساسية</bdi></h2>
+<ol class="skills listecomp">
+<li><bdi class="l-fr" lang="fr">Post-édition de traduction</bdi><bdi class="l-en" lang="en">Translation post-editing</bdi><bdi class="l-ar" lang="ar">التحرير اللاحق للترجمة</bdi></li>
+<li><bdi class="l-fr" lang="fr">Spécialisation (juridique, médical, littéraire)</bdi><bdi class="l-en" lang="en">Specialisation (legal, medical, literary)</bdi><bdi class="l-ar" lang="ar">التخصّص (قانوني، طبي، أدبي)</bdi></li>
+<li><bdi class="l-fr" lang="fr">Gestion de terminologie</bdi><bdi class="l-en" lang="en">Terminology management</bdi><bdi class="l-ar" lang="ar">إدارة المصطلحات</bdi></li>
+</ol>
+</section>
+</div>
+<aside>
+<h2><bdi class="l-fr" lang="fr">Exposition à l'IA</bdi><bdi class="l-en" lang="en">AI exposure</bdi><bdi class="l-ar" lang="ar">التعرّض للذكاء الاصطناعي</bdi></h2>
+<div aria-label="Exposition à l'IA : 4 sur 5" class="niveau" role="img"><span style="width:80%"></span></div>
+<p><small><bdi class="l-fr" lang="fr">Estimation indicative sur 5.</bdi><bdi class="l-en" lang="en">Indicative estimate out of 5.</bdi><bdi class="l-ar" lang="ar">تقدير تقريبي من 5.</bdi></small></p>
+<p><strong><bdi class="l-fr" lang="fr">Horizon :</bdi><bdi class="l-en" lang="en">Horizon:</bdi><bdi class="l-ar" lang="ar">الأفق الزمني:</bdi></strong> <bdi class="l-fr" lang="fr">Moyen terme</bdi><bdi class="l-en" lang="en">Medium term</bdi><bdi class="l-ar" lang="ar">متوسط المدى</bdi></p>
+<h3><bdi class="l-fr" lang="fr">Autres métiers</bdi><bdi class="l-en" lang="en">Other jobs</bdi><bdi class="l-ar" lang="ar">مهن أخرى</bdi></h3>
+<ul>
+<li><a href="metier-saisie-donnees.html" target="_top"><bdi class="l-fr" lang="fr">Opérateur de saisie de données</bdi><bdi class="l-en" lang="en">Data entry operator</bdi><bdi class="l-ar" lang="ar">عامل إدخال البيانات</bdi></a></li>
+<li><a href="metier-centre-appels.html" target="_top"><bdi class="l-fr" lang="fr">Agent de centre d'appels (niveau 1)</bdi><bdi class="l-en" lang="en">Call center agent (level 1)</bdi><bdi class="l-ar" lang="ar">موظف مركز اتصال (المستوى 1)</bdi></a></li>
+<li><a href="metier-caissier.html" target="_top"><bdi class="l-fr" lang="fr">Caissier / agent de contrôle</bdi><bdi class="l-en" lang="en">Cashier / checkout controller</bdi><bdi class="l-ar" lang="ar">أمين صندوق / عون مراقبة</bdi></a></li>
+</ul>
+</aside>
 </main>
 </div>
-<!-- Pied de page -->
-<footer><p><small>Mini-projet Programmation Web 1, 2026-2027. Contenu rédigé avec l'aide d'une IA générative.</small></p></footer>
+<footer>
+<p><small><bdi class="l-fr" lang="fr">Mini-projet Programmation Web 1, 2026-2027. ISG Institut supérieur de gestion</bdi><bdi class="l-en" lang="en">Web Programming 1 mini-project, 2026-2027. ISG Institut supérieur de gestion</bdi><bdi class="l-ar" lang="ar">مشروع مصغّر في برمجة الويب 1، 2026-2027. ISG المعهد العالي للتصرف</bdi></small></p>
+</footer>
 </body>
 </html>
